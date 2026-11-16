@@ -95,6 +95,9 @@ def ler_csv(caminho):
     titulo_cols = colunas_titulo(linhas[0].keys())
     tem_titulo_simples = "Title" in linhas[0]
     hoje = datetime.date.today()
+    # Segunda da semana do arquivo: separa pendência aberta na semana da acumulada.
+    fim = datetime.datetime.strptime(caminho.stem, "%Y-%m-%d").date()
+    inicio = fim - datetime.timedelta(days=fim.weekday())
 
     itens = []
     frentes = {}
@@ -134,13 +137,16 @@ def ler_csv(caminho):
         frente = PREFIXO_RE.sub("", contexto.get(1) or contexto.get(0) or "Sem frente")
         tags = [t.strip().lower() for t in (linha.get("Tags") or "").split(";") if t.strip()]
         changed = parse_data(linha.get("Changed Date"))
+        criado = parse_data(linha.get("Created Date"))
+        b = bucket(estado, tags)
 
         item = {
             "id": (linha.get("ID") or "").strip(),
             "tipo": tipo,
             "titulo": PREFIXO_RE.sub("", titulo),
             "estado": estado,
-            "bucket": bucket(estado, tags),
+            "bucket": b,
+            "novo": b != "done" and criado is not None and criado >= inicio,
             "responsavel": limpar_responsavel(linha.get("Assigned To") or ""),
             "dias": (hoje - changed).days if changed else None,
         }
@@ -189,9 +195,11 @@ def montar():
     for caminho in arquivos:
         chave = caminho.stem
         itens, frentes = ler_csv(caminho)
-        stats = {"done": 0, "prog": 0, "todo": 0, "block": 0}
+        # novos = abertos criados na semana; o resto do aberto é pendência acumulada.
+        stats = {"done": 0, "prog": 0, "todo": 0, "block": 0, "novos": 0}
         for i in itens:
             stats[i["bucket"]] = stats.get(i["bucket"], 0) + 1
+            stats["novos"] += i["novo"]
         semanas.append({
             "arquivo": chave,
             "periodo": periodo(chave),

@@ -40,44 +40,23 @@ Sem isso a página não muda. O `build.py` aborta se os marcadores sumirem do `i
 
 ## O resumo em prosa
 
-Duas a seis linhas, no passado, dizendo o que andou. Estrutura que funciona:
+É a visão executiva da segunda: 5 perguntas fixas (o que foi pedido, o que foi entregue, o que ficou
+pendente ou em risco, as prioridades da semana, o que preciso decidir) e resultado em vez de atividade.
+O modelo e as regras ficam na skill `/semana` (`~/.claude/skills/semana/SKILL.md`, passo 3), que é a
+única fonte. A lista de tasks fica embaixo, na página, como detalhe para consulta.
 
-```markdown
-# Semana de DD/MM a DD/MM
-
-Uma ou duas frases sobre o que andou de fato.
-
-## Prioridades da semana (DD/MM a DD/MM)
-1. **Frente** — o que fazer nesta semana. #id #id
-2. ...
-
-## Reuniões da semana
-- **DD/MM — Assunto**, com quem. O que saiu dela. #id
-
-## Destaques
-- **Frente** — o que entregou, com número ou nome concreto.
-
-## Aguardando terceiros
-- **Quem** — o que está esperando, com número do chamado.
-
-## Urgente do nosso time
-O que trava outra coisa, e o que trava.
-```
-
-Não repita a lista de tasks: ela já está na página, logo abaixo. O resumo diz o que os números não
-dizem.
+**Números:** concluídas na semana e pendências acumuladas são contas separadas. O `build.py` grava
+`stats.novos` (abertos criados na semana). A página não mostra % de concluídas sobre o total.
 
 ## A página
 
 Visual do MS Design System: tokens `--ds-*` embutidos no `<style>` do `index.html`, sem CSS
-externo. A lista numerada logo abaixo de `## Prioridades...` vira cards numerados, e todo `#id` do
+externo. A lista numerada logo abaixo do título que contém "Prioridades" vira cards numerados, e todo `#id` do
 resumo vira link do TFS. Os dois efeitos vêm do JS da página, e o autor só escreve markdown.
 
-Uma tela, uma rolagem: números, bloqueios em destaque, resumo, entregas por frente. Sem árvore,
-sem painel de detalhe, sem filtro.
-
-Grupo com item em aberto nasce aberto; grupo 100% finalizado nasce fechado. Dentro do grupo, mais
-de cinco finalizados ficam recolhidos — lista longa de `Done` é scroll sem informação.
+Duas camadas: no topo, números, bloqueios e a visão executiva; embaixo, "Detalhe para consulta",
+com as pendências por frente e as concluídas. Os grupos do detalhe nascem fechados. Sem árvore, sem
+filtro.
 
 Os dados são embutidos no HTML, sem `fetch`. Isso mantém a página abrindo por duplo clique
 (`file://`) e no Pages sem CORS. Se for adicionar dado novo, siga o mesmo caminho.
