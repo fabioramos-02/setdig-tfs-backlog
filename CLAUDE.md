@@ -89,6 +89,7 @@ GitHub Pages, *deploy from a branch*: raiz de `master`. `git push origin master`
 
 ## O que este repo não faz
 
-- Não consulta a API do TFS. O export do CSV é manual, pela UI.
+- Não consulta a API do TFS. O CSV vem do `../lancar-demandas-xvia` (`python -m src.semana`), que grava
+  em `dados/` no formato do export da UI. O export manual pela UI continua valendo.
 - Não edita work item, não muda estado, não comenta.
 - Não guarda backlog paralelo. Isso era o propósito antigo e foi descontinuado em 04/09/2026.
