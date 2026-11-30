@@ -11,7 +11,9 @@ o que já aconteceu, na forma de CSV exportado. Não misture os dois fluxos.
 | Caminho | O que é |
 |---|---|
 | `dados/AAAA-MM-DD.csv` | export bruto da query do TFS. Nunca editar à mão. |
-| `relatorios/AAAA-MM-DD.md` | resumo em prosa da semana. Escrito ou gerado. |
+| `relatorios/AAAA-MM-DD.json` | visão executiva da semana (v2, desde 27/11/2026), com decisões, situação das pendências e RASTRO. |
+| `relatorios/AAAA-MM-DD.md` | resumo em prosa das semanas antigas. A página usa quando não há `.json`. |
+| `tests/test_build.py` | situação, compromissos e validação do JSON (`python -m pytest -q tests`). |
 | `build.py` | junta os dois e reescreve `index.html`. |
 | `index.html` | **gerado** entre `/*DATA_START*/` e `/*DATA_END*/`. O resto do arquivo é template — pode editar. |
 
@@ -33,17 +35,17 @@ Sem isso a página não muda. O `build.py` aborta se os marcadores sumirem do `i
   filtra `Done` esconde o pendente e o bloqueado — que é o que a reunião de segunda precisa ver.
 - **PBI, Feature e Epic não viram linha.** Eles dão o agrupamento. Contar PBI como pendência infla
   o número sem dizer nada. O que aparece são Tasks e Bugs.
-- **Bloqueio é a tag `bloqueio`** no work item. Não existe campo de impedimento no processo Scrum
-  deste TFS. Sem a tag, a coluna nasce zerada.
+- **Situação da pendência** (atrasada, aguardando decisão, aguardando terceiro, risco, em execução, priorizada,
+  planejada): regra no `build.py` (`situacao()`), classificação da IA no JSON da semana. Pendência não é atraso. A
+  tag `bloqueio` continua valendo como antes.
 - **O prefixo `[SGD] - ` é removido na exibição.** Todo item do time tem; repetir em cada linha é
   ruído.
 
-## O resumo em prosa
+## A visão executiva
 
-É a visão executiva da segunda: 5 perguntas fixas (o que foi pedido, o que foi entregue, o que ficou
-pendente ou em risco, as prioridades da semana, o que preciso decidir) e resultado em vez de atividade.
-O modelo e as regras ficam na skill `/semana` (`~/.claude/skills/semana/SKILL.md`, passo 3), que é a
-única fonte. A lista de tasks fica embaixo, na página, como detalhe para consulta.
+Campos do JSON, checklist de governança (não inventar, conclusão ≠ aprovação, pendência ≠ atraso), RASTRO e
+congelamento depois do alinhamento: tudo na skill `/semana` (`~/.claude/skills/semana/SKILL.md`), que é a única fonte.
+Semana congelada (`congelado_em`) não se regera; correção vai em `correcoes`.
 
 **Números:** concluídas na semana e pendências acumuladas são contas separadas. O `build.py` grava
 `stats.novos` (abertos criados na semana). A página não mostra % de concluídas sobre o total.
@@ -51,12 +53,10 @@ O modelo e as regras ficam na skill `/semana` (`~/.claude/skills/semana/SKILL.md
 ## A página
 
 Visual do MS Design System: tokens `--ds-*` embutidos no `<style>` do `index.html`, sem CSS
-externo. A lista numerada logo abaixo do título que contém "Prioridades" vira cards numerados, e todo `#id` do
-resumo vira link do TFS. Os dois efeitos vêm do JS da página, e o autor só escreve markdown.
-
-Duas camadas: no topo, números, bloqueios e a visão executiva; embaixo, "Detalhe para consulta",
-com as pendências por frente e as concluídas. Os grupos do detalhe nascem fechados. Sem árvore, sem
-filtro.
+externo. Quatro abas (teclado com setas): **Visão executiva** (KPIs, destaque, decisões, entregas × atenção,
+prioridades, frentes, compromissos da semana anterior e o RASTRO), **Backlog** (composição, pendências por situação e
+por frente, concluídas), **Histórico** (concluídas por semana em SVG) e **Decisões** (desta semana e da anterior).
+Todo `#id` vira link do TFS. Para conferir: servidor `setdig-tfs-backlog` no `.claude/launch.json` do lancar-demandas-xvia.
 
 Os dados são embutidos no HTML, sem `fetch`. Isso mantém a página abrindo por duplo clique
 (`file://`) e no Pages sem CORS. Se for adicionar dado novo, siga o mesmo caminho.
