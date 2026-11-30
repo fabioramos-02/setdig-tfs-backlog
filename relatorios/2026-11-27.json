@@ -2,68 +2,257 @@
   "frase": "O padrão de serviço do Orquestrador e do X-Forms ficou pronto e foi apresentado, e o Encontro da Rede aconteceu. A governança do Design System e a homologação do CMS seguem abertas.",
   "pedido": {
     "texto": "No alinhamento de 23/11, a chefia pôs o padrão de serviço como foco. Também pediu para retomar o CadÚnico no Conecta, receber o inventário de sistemas classificado para o BI e estudar o Design System aplicado a BI e sistemas internos.",
-    "ids": [1380561, 1380568, 1380579, 1380566]
+    "ids": [
+      1380561,
+      1380568,
+      1380579,
+      1380566
+    ]
   },
   "destaque": {
     "titulo": "Padrão de serviço digital concluído",
     "texto": "Requisitos, guia do desenvolvedor e guia de instrução para IA orientam a construção de serviços no Orquestrador e no X-Forms. Apresentado e aprovado pela Duda em 25/11/2026 (registro no vault: 20-projeto/00-moc-projetos).",
-    "ids": [1380561]
+    "ids": [
+      1380561
+    ]
   },
   "entregas": [
-    {"frente": "Padrão de serviço",
-     "feito": "Requisitos padrão, guia do desenvolvedor, guia de instrução para IA e comparação com o GOV.UK e o gov.br.",
-     "resultado": "Todo serviço novo no Orquestrador e no X-Forms tem regra e guia.",
-     "importa": "Os órgãos e a X-VIA constroem serviços do mesmo jeito, e a revisão fica mais rápida.",
-     "ids": [1380562, 1380564, 1381324, 1380565]},
-    {"frente": "Rede de Transformação Digital",
-     "feito": "II Encontro da Rede em 26/11, com o slide da jornada do cidadão.",
-     "resultado": "Os pontos focais dos órgãos viram o plano da plataforma.",
-     "importa": "A adesão dos órgãos depende de entenderem o caminho.",
-     "ids": [1377747, 1381777]},
-    {"frente": "Carta de serviço",
-     "feito": "Levantamento AS IS da sincronização da carta com o gov.br e pacote de entrega para a X-VIA; BI com os acessos às cartas por órgão.",
-     "resultado": "A X-VIA tem o que precisa para manter a publicação no gov.br na nova plataforma.",
-     "importa": "Sem a sincronização, a carta publicada no Estado e a do gov.br se separam.",
-     "ids": [1372624, 1368460, 1383180]},
-    {"frente": "Design System",
-     "feito": "Laboratório do Design System para sistemas internos e BI montado e estudo com IA concluído.",
-     "resultado": "Base pronta para apresentar a aplicação do DS fora do portal.",
-     "importa": "BI e sistemas internos passam a seguir o mesmo padrão visual e de acessibilidade.",
-     "ids": [1381826, 1380566]}
+    {
+      "frente": "Padrão de serviço",
+      "feito": "Requisitos padrão, guia do desenvolvedor, guia de instrução para IA e comparação com o GOV.UK e o gov.br.",
+      "resultado": "Todo serviço novo no Orquestrador e no X-Forms tem regra e guia.",
+      "importa": "Os órgãos e a X-VIA constroem serviços do mesmo jeito, e a revisão fica mais rápida.",
+      "ids": [
+        1380562,
+        1380564,
+        1381324,
+        1380565
+      ]
+    },
+    {
+      "frente": "Rede de Transformação Digital",
+      "feito": "II Encontro da Rede em 26/11, com o slide da jornada do cidadão.",
+      "resultado": "Os pontos focais dos órgãos viram o plano da plataforma.",
+      "importa": "A adesão dos órgãos depende de entenderem o caminho.",
+      "ids": [
+        1377747,
+        1381777
+      ]
+    },
+    {
+      "frente": "Carta de serviço",
+      "feito": "Levantamento AS IS da sincronização da carta com o gov.br e pacote de entrega para a X-VIA; BI com os acessos às cartas por órgão.",
+      "resultado": "A X-VIA tem o que precisa para manter a publicação no gov.br na nova plataforma.",
+      "importa": "Sem a sincronização, a carta publicada no Estado e a do gov.br se separam.",
+      "ids": [
+        1372624,
+        1368460,
+        1383180
+      ]
+    },
+    {
+      "frente": "Design System",
+      "feito": "Laboratório do Design System para sistemas internos e BI montado e estudo com IA concluído.",
+      "resultado": "Base pronta para apresentar a aplicação do DS fora do portal.",
+      "importa": "BI e sistemas internos passam a seguir o mesmo padrão visual e de acessibilidade.",
+      "ids": [
+        1381826,
+        1380566
+      ]
+    }
   ],
   "atencao": [
-    {"titulo": "Governança do Design System aberta há duas semanas", "situacao": "risco", "quem": "Fabio e Daniele; aprovação da Duda", "ids": [1376935, 1377724]},
-    {"titulo": "Ajustes da homologação do CMS abertos", "situacao": "pendente", "quem": "Time da SGD homologa; X-VIA ajusta", "ids": [1366672, 1367302]},
-    {"titulo": "Pedido do CadÚnico no Conecta parado", "situacao": "aguardando_decisao", "quem": "Duda: quem conduz o pedido", "ids": [1380569]},
-    {"titulo": "Inventário de sistemas classificado não chegou", "situacao": "aguardando_terceiro", "quem": "Gustavo", "ids": [1380579]}
+    {
+      "titulo": "Governança do Design System aberta há duas semanas",
+      "situacao": "risco",
+      "quem": "Fabio e Daniele; aprovação da Duda",
+      "ids": [
+        1376935,
+        1377724
+      ]
+    },
+    {
+      "titulo": "Ajustes da homologação do CMS abertos",
+      "situacao": "pendente",
+      "quem": "Time da SGD homologa; X-VIA ajusta",
+      "ids": [
+        1366672,
+        1367302
+      ]
+    },
+    {
+      "titulo": "Pedido do CadÚnico no Conecta parado",
+      "situacao": "aguardando_decisao",
+      "quem": "Duda: quem conduz o pedido",
+      "ids": [
+        1380569
+      ]
+    },
+    {
+      "titulo": "Inventário de sistemas classificado não chegou",
+      "situacao": "aguardando_terceiro",
+      "quem": "Gustavo",
+      "ids": [
+        1380579
+      ]
+    }
   ],
   "prioridades": [
-    {"titulo": "Homologar as cartas de serviço no CMS", "resultado": "Homologação concluída e ajustes passados à X-VIA.", "prazo": "", "ids": [1366672, 1367302]},
-    {"titulo": "Apresentar a governança e o estudo do Design System", "resultado": "Governança e estudo apresentados; aprovação registrada.", "prazo": "", "ids": [1376935, 1377724, 1380566]},
-    {"titulo": "Atualizar o BI de sistemas", "resultado": "BI com a planilha do inventário preenchida.", "prazo": "", "ids": [1380579]}
+    {
+      "titulo": "Homologar as cartas de serviço no CMS",
+      "resultado": "Homologação concluída e ajustes passados à X-VIA.",
+      "prazo": "",
+      "ids": [
+        1366672,
+        1367302
+      ]
+    },
+    {
+      "titulo": "Apresentar a governança e o estudo do Design System",
+      "resultado": "Governança e estudo apresentados; aprovação registrada.",
+      "prazo": "",
+      "ids": [
+        1376935,
+        1377724,
+        1380566
+      ]
+    },
+    {
+      "titulo": "Atualizar o BI de sistemas",
+      "resultado": "BI com a planilha do inventário preenchida.",
+      "prazo": "",
+      "ids": [
+        1380579
+      ]
+    }
   ],
   "decisoes": [
-    {"pauta": "Quem conduz os pedidos de API no Conecta, agora que o Fabio é gestor no programa", "impacto": "O pedido do CadÚnico segue parado.", "quem_decide": "Duda", "prazo": "30/11/2026", "decisao": "", "data_decisao": "", "ids": [1380569, 1380568]},
-    {"pauta": "Quais pontos do ponto de controle de 27/11 viram demanda e quem faz cada um", "impacto": "Os encaminhamentos com a X-VIA não ficam formalizados.", "quem_decide": "Duda", "prazo": "30/11/2026", "decisao": "", "data_decisao": "", "ids": [1378144, 1378068, 1375104, 1368637]},
-    {"pauta": "Data e público das apresentações do Design System (governança e estudo)", "impacto": "A governança e a adoção pelos órgãos não avançam.", "quem_decide": "Duda", "prazo": "30/11/2026", "decisao": "", "data_decisao": "", "ids": [1377724, 1380566]}
+    {
+      "pauta": "Quem conduz os pedidos de API no Conecta, agora que o Fabio é gestor no programa",
+      "impacto": "O pedido do CadÚnico segue parado.",
+      "quem_decide": "Duda",
+      "prazo": "30/11/2026",
+      "decisao": "O pedido de API no Conecta continua passando pelo Sandro (CSIC). O Fabio toca a frente com o Sandro e redige os pedidos.",
+      "data_decisao": "30/11/2026",
+      "ids": [
+        1380569,
+        1380568
+      ]
+    },
+    {
+      "pauta": "Quais pontos do ponto de controle de 27/11 viram demanda e quem faz cada um",
+      "impacto": "Os encaminhamentos com a X-VIA não ficam formalizados.",
+      "quem_decide": "Duda",
+      "prazo": "30/11/2026",
+      "decisao": "Os pontos viraram demanda: o reportar erro ganha um pacote de entrega do backoffice no CMS (CGE vê todos; Gerente e Coordenador, os do seu órgão). Registro na nota do alinhamento de 30/11.",
+      "data_decisao": "30/11/2026",
+      "ids": [
+        1378144,
+        1378068,
+        1375104,
+        1368637
+      ]
+    },
+    {
+      "pauta": "Data e público das apresentações do Design System (governança e estudo)",
+      "impacto": "A governança e a adoção pelos órgãos não avançam.",
+      "quem_decide": "Duda",
+      "prazo": "30/11/2026",
+      "decisao": "Marcar reunião da Duda com o Victor Carnaval sobre a hierarquia da governança do Design System; a Thereza puxa a reunião com Sandro, Fred, Fabinho e Fabio sobre BI e Design System (inclusive o BI do Qlik).",
+      "data_decisao": "30/11/2026",
+      "ids": [
+        1377724,
+        1380566
+      ]
+    }
   ],
   "situacoes": {
-    "1376935": {"situacao": "risco", "fonte": "Aberta desde o alinhamento de 16/11; apresentação #1377724 depende dela"},
-    "1377724": {"situacao": "risco", "fonte": "Depende da governança #1376935"},
-    "1366672": {"situacao": "pendente", "fonte": "Homologação do CMS nesta semana (alinhamento 30/11)"},
-    "1367302": {"situacao": "pendente", "fonte": "Homologação do CMS nesta semana (alinhamento 30/11)"},
-    "1380569": {"situacao": "aguardando_decisao", "fonte": "Fabio, 30/11: alinhar com a Duda quem conduz no Conecta"},
-    "1380579": {"situacao": "aguardando_terceiro", "fonte": "Planilha classificada ainda com o Gustavo (task aberta desde 23/11)"},
-    "1374675": {"situacao": "aguardando_terceiro", "fonte": "Reunião técnica depende da infraestrutura da X-VIA e da equipe de redes"},
-    "1364614": {"situacao": "aguardando_terceiro", "fonte": "Credencial de produção do assinador depende do gov.br"}
+    "1376935": {
+      "situacao": "risco",
+      "fonte": "Aberta desde o alinhamento de 16/11; apresentação #1377724 depende dela"
+    },
+    "1377724": {
+      "situacao": "risco",
+      "fonte": "Depende da governança #1376935"
+    },
+    "1366672": {
+      "situacao": "pendente",
+      "fonte": "Homologação do CMS nesta semana (alinhamento 30/11)"
+    },
+    "1367302": {
+      "situacao": "pendente",
+      "fonte": "Homologação do CMS nesta semana (alinhamento 30/11)"
+    },
+    "1380569": {
+      "situacao": "aguardando_decisao",
+      "fonte": "Fabio, 30/11: alinhar com a Duda quem conduz no Conecta"
+    },
+    "1380579": {
+      "situacao": "aguardando_terceiro",
+      "fonte": "Planilha classificada ainda com o Gustavo (task aberta desde 23/11)"
+    },
+    "1374675": {
+      "situacao": "aguardando_terceiro",
+      "fonte": "Reunião técnica depende da infraestrutura da X-VIA e da equipe de redes"
+    },
+    "1364614": {
+      "situacao": "aguardando_terceiro",
+      "fonte": "Credencial de produção do assinador depende do gov.br"
+    }
   },
   "frentes": [
-    {"nome": "Padrão de serviço e Orquestrador", "status": "avancando", "resumo": "Padrão concluído e apresentado; regras funcionais do Orquestrador seguem.", "ids": [1380561, 1381519]},
-    {"nome": "Carta de serviço", "status": "atencao", "resumo": "Sincronização com o gov.br mapeada; homologação no CMS é a prioridade da semana.", "ids": [1372624, 1366672]},
-    {"nome": "Design System", "status": "atencao", "resumo": "Estudo e laboratório prontos; governança ainda sem aprovação.", "ids": [1380566, 1376935]},
-    {"nome": "Dados e BI", "status": "atencao", "resumo": "Acessos às cartas no BI; inventário de sistemas espera a planilha do Gustavo.", "ids": [1383180, 1380579]},
-    {"nome": "Conecta gov.br", "status": "atencao", "resumo": "Texto do CadÚnico pronto; falta decidir quem conduz.", "ids": [1380569]},
-    {"nome": "Migração para o SmartPass", "status": "parado", "resumo": "As 35 migrações lançadas em 29/10 ainda não começaram.", "ids": [1371365]}
+    {
+      "nome": "Padrão de serviço e Orquestrador",
+      "status": "avancando",
+      "resumo": "Padrão concluído e apresentado; regras funcionais do Orquestrador seguem.",
+      "ids": [
+        1380561,
+        1381519
+      ]
+    },
+    {
+      "nome": "Carta de serviço",
+      "status": "atencao",
+      "resumo": "Sincronização com o gov.br mapeada; homologação no CMS é a prioridade da semana.",
+      "ids": [
+        1372624,
+        1366672
+      ]
+    },
+    {
+      "nome": "Design System",
+      "status": "atencao",
+      "resumo": "Estudo e laboratório prontos; governança ainda sem aprovação.",
+      "ids": [
+        1380566,
+        1376935
+      ]
+    },
+    {
+      "nome": "Dados e BI",
+      "status": "atencao",
+      "resumo": "Acessos às cartas no BI; inventário de sistemas espera a planilha do Gustavo.",
+      "ids": [
+        1383180,
+        1380579
+      ]
+    },
+    {
+      "nome": "Conecta gov.br",
+      "status": "atencao",
+      "resumo": "Texto do CadÚnico pronto; falta decidir quem conduz.",
+      "ids": [
+        1380569
+      ]
+    },
+    {
+      "nome": "Migração para o SmartPass",
+      "status": "parado",
+      "resumo": "As 35 migrações lançadas em 29/10 ainda não começaram.",
+      "ids": [
+        1371365
+      ]
+    }
   ],
   "rastro": {
     "responsavel": "Fabio Willian Lima Ramos (SGD)",
@@ -78,6 +267,6 @@
     "revisao": "Fabio, 30/11/2026: revisou no chat, pediu a entrega da sincronização com o gov.br e a atualização das concluídas",
     "output": "Esta página e a nota do vault, levadas ao alinhamento de 30/11/2026 com a Duda"
   },
-  "congelado_em": "",
+  "congelado_em": "30/11/2026",
   "correcoes": []
 }
