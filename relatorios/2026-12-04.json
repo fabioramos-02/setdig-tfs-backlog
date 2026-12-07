@@ -1,0 +1,315 @@
+{
+  "frase": "As evidências do Contrato de Gestão foram entregues, o guia de integração ao SmartPass chegou ao Monitor de Acessibilidade e o buscador novo foi comparado com o antigo. Os pacotes de entrega esperam a validação da Duda.",
+  "pedido": {
+    "texto": "No alinhamento de 30/11, a chefia pôs como foco organizar o GitLab para o Orquestrador funcionar. Também pediu o pacote do backoffice do reportar erro, o piloto do SmartPass com gov.br no Monitor de Acessibilidade, o teste do buscador do portal, a campanha do App e o avanço no Conecta gov.br.",
+    "ids": [
+      1374513,
+      1384457,
+      1384461,
+      1384469,
+      1384465,
+      1384477
+    ]
+  },
+  "destaque": {
+    "titulo": "Governança do GitLab e do Design System formalizada",
+    "texto": "A governança de acesso ao Design System e dos grupos no GitLab foi formalizada em 01/12. Concluída, ainda sem aprovação: a hierarquia da governança vai à reunião de 07/12, 10h, com o Victor e o Maycon.",
+    "ids": [
+      1374513,
+      1376935,
+      1384489
+    ]
+  },
+  "entregas": [
+    {
+      "frente": "SmartPass",
+      "feito": "Roteiro de integração com o Cezar, passo a passo e Swagger local com o Everaldo, client alinhado com a X-VIA; guia e dados de integração enviados ao Cezar.",
+      "resultado": "O técnico do Monitor de Acessibilidade tem tudo para integrar o login com SmartPass e gov.br.",
+      "importa": "O piloto abre o caminho para os 35 sistemas que ainda entram pelo Controlador.",
+      "ids": [
+        1384462,
+        1384463,
+        1384464,
+        1387523,
+        1387027
+      ]
+    },
+    {
+      "frente": "Contrato de Gestão SEGOV 2026",
+      "feito": "Evidências finalizadas e colocadas na rede.",
+      "resultado": "A SEGOV tem a comprovação da plataforma, dos módulos na infraestrutura do Estado, do novo Portal e do Conecta.",
+      "importa": "O contrato de gestão depende dessas evidências para ser avaliado.",
+      "ids": [
+        1386283,
+        1386284,
+        1386285,
+        1386286,
+        1386287
+      ]
+    },
+    {
+      "frente": "Buscador do portal",
+      "feito": "Levantamento do buscador antigo, documentação do novo, teste automático com 30 buscas reais e pacote de entrega.",
+      "resultado": "O novo acertou 22 das 30 buscas; o antigo, 18.",
+      "importa": "Mostra que o novo buscador resolve e traz uma proposta de evolução sem IA, só com os dados da carta.",
+      "ids": [
+        1384469,
+        1384470,
+        1384471,
+        1384472,
+        1384473
+      ]
+    },
+    {
+      "frente": "Conecta gov.br",
+      "feito": "Pedido do CadÚnico retomado com o Sandro, reunião com o Leomar (SEAD) em 03/12 e levantamento dos órgãos que usam o Conecta.",
+      "resultado": "O pedido do CadÚnico voltou a andar pelo caminho decidido (CSIC).",
+      "importa": "O CadÚnico é base para serviços sociais da SEAD na plataforma.",
+      "ids": [
+        1380569,
+        1384480,
+        1386936,
+        1384478
+      ]
+    }
+  ],
+  "atencao": [
+    {
+      "titulo": "Nova homologação das cartas no CMS em andamento",
+      "situacao": "pendente",
+      "quem": "Antonio finaliza as gravações; Fabio avalia e responde ao Maycon",
+      "ids": [
+        1365869,
+        1366672,
+        1367302
+      ]
+    },
+    {
+      "titulo": "Ofício ao IMASUL sem retorno trava o Estrada Viva e o Licenciamento Ambiental",
+      "situacao": "aguardando_terceiro",
+      "quem": "IMASUL",
+      "ids": [
+        1364511,
+        1364485,
+        1364498
+      ]
+    },
+    {
+      "titulo": "Migração do Controlador para o SmartPass não começou",
+      "situacao": "risco",
+      "quem": "SGD; o piloto do Monitor de Acessibilidade e o kit de migração abrem o caminho",
+      "ids": [
+        1371365
+      ]
+    }
+  ],
+  "prioridades": [
+    {
+      "titulo": "Fechar a homologação das cartas no CMS",
+      "resultado": "Gravações do Antonio avaliadas e retorno dado ao Maycon.",
+      "prazo": "",
+      "ids": [
+        1365869,
+        1366672,
+        1367302
+      ]
+    },
+    {
+      "titulo": "Registrar a decisão sobre a governança do Design System",
+      "resultado": "Decisão da reunião de 07/12 registrada e governança apresentada ao Caio e aos líderes.",
+      "prazo": "",
+      "ids": [
+        1384489,
+        1377724
+      ]
+    },
+    {
+      "titulo": "Levar à X-VIA o buscador e os pacotes validados",
+      "resultado": "Pacotes aprovados pela Duda encaminhados à X-VIA.",
+      "prazo": "",
+      "ids": [
+        1384469,
+        1384457,
+        1384465
+      ]
+    }
+  ],
+  "decisoes": [
+    {
+      "pauta": "Apresentação do estudo e do pacote de entrega do buscador do portal",
+      "impacto": "A X-VIA não recebe a proposta de evolução do buscador.",
+      "quem_decide": "Duda",
+      "prazo": "07/12/2026",
+      "decisao": "",
+      "data_decisao": "",
+      "ids": [
+        1384469,
+        1384473
+      ]
+    },
+    {
+      "pauta": "Validação e revalidação dos pacotes de entrega: reportar erro, campanha do App e guia de governança do Orquestrador",
+      "impacto": "Os pacotes não seguem para a X-VIA nem para a comunicação.",
+      "quem_decide": "Duda",
+      "prazo": "07/12/2026",
+      "decisao": "",
+      "data_decisao": "",
+      "ids": [
+        1384457,
+        1384460,
+        1384465,
+        1381518
+      ]
+    },
+    {
+      "pauta": "Encerrar Multas e Débito de Veículos do Detran, que não serão migrados (virão APIs novas)",
+      "impacto": "Os itens seguem abertos no backlog da X-VIA.",
+      "quem_decide": "Duda",
+      "prazo": "07/12/2026",
+      "decisao": "",
+      "data_decisao": "",
+      "ids": [
+        1368296,
+        1368315
+      ]
+    },
+    {
+      "pauta": "Destino dos 5 serviços do Portal do Servidor que a secretaria não consegue ajustar (Contracheque, Informe de rendimentos, BIM, Diárias, Clube de benefícios)",
+      "impacto": "Os itens seguem impedidos sem dono.",
+      "quem_decide": "Duda",
+      "prazo": "07/12/2026",
+      "decisao": "",
+      "data_decisao": "",
+      "ids": [
+        1364314,
+        1364327,
+        1364353,
+        1364366,
+        1364379
+      ]
+    }
+  ],
+  "situacoes": {
+    "1365869": {
+      "situacao": "pendente",
+      "fonte": "Maycon reimportou as cartas em 02/12; Antonio finaliza as gravações (Fabio, 07/12)"
+    },
+    "1366672": {
+      "situacao": "pendente",
+      "fonte": "Depende da nova homologação #1365869"
+    },
+    "1367302": {
+      "situacao": "pendente",
+      "fonte": "Depende da nova homologação #1365869"
+    },
+    "1384460": {
+      "situacao": "aguardando_decisao",
+      "fonte": "Pacote do reportar erro espera a validação da Duda (alinhamento 07/12)"
+    },
+    "1381518": {
+      "situacao": "aguardando_decisao",
+      "fonte": "Guia de governança espera a apresentação à Duda"
+    },
+    "1377724": {
+      "situacao": "aguardando_decisao",
+      "fonte": "Depende da reunião de governança de 07/12, 10h"
+    },
+    "1371365": {
+      "situacao": "risco",
+      "fonte": "35 migrações lançadas em 29/10 ainda sem início"
+    },
+    "1374675": {
+      "situacao": "aguardando_terceiro",
+      "fonte": "Reunião técnica depende da infraestrutura da X-VIA e da equipe de redes"
+    },
+    "1364614": {
+      "situacao": "aguardando_terceiro",
+      "fonte": "Credencial de produção do assinador depende do gov.br"
+    },
+    "1377736": {
+      "situacao": "pendente",
+      "fonte": "Apresentação dos dados mestres marcada para 08/12, 14h (agenda do Zimbra)"
+    }
+  },
+  "frentes": [
+    {
+      "nome": "Padrão de serviço e Orquestrador",
+      "status": "avancando",
+      "resumo": "Governança do GitLab formalizada; guia de governança espera a Duda.",
+      "ids": [
+        1374513,
+        1381518
+      ]
+    },
+    {
+      "nome": "Carta de serviço",
+      "status": "atencao",
+      "resumo": "Pacote do reportar erro pronto e credencial do gov.br liberada; nova homologação no CMS em andamento.",
+      "ids": [
+        1384457,
+        1385960,
+        1365869
+      ]
+    },
+    {
+      "nome": "Portal e buscador",
+      "status": "avancando",
+      "resumo": "Buscador novo comparado com o antigo; estudo e pacote vão à Duda.",
+      "ids": [
+        1384469
+      ]
+    },
+    {
+      "nome": "Design System",
+      "status": "atencao",
+      "resumo": "Governança formalizada; hierarquia decidida na reunião de 07/12.",
+      "ids": [
+        1376935,
+        1384489,
+        1377724
+      ]
+    },
+    {
+      "nome": "SmartPass",
+      "status": "avancando",
+      "resumo": "Guia de integração entregue ao Monitor de Acessibilidade; as 35 migrações seguem paradas.",
+      "ids": [
+        1384461,
+        1371365
+      ]
+    },
+    {
+      "nome": "Conecta gov.br",
+      "status": "avancando",
+      "resumo": "CadÚnico retomado com o Sandro; reunião com a SEAD feita.",
+      "ids": [
+        1380569,
+        1386936
+      ]
+    },
+    {
+      "nome": "Contrato de Gestão SEGOV",
+      "status": "avancando",
+      "resumo": "Evidências de 2026 finalizadas e na rede.",
+      "ids": [
+        1386287
+      ]
+    }
+  ],
+  "rastro": {
+    "responsavel": "Fabio Willian Lima Ramos (SGD)",
+    "alimentacao": [
+      "CSV do TFS (work items do Fabio), puxado pela API em 07/12/2026 (python -m src.semana)",
+      "Nota do alinhamento com a Duda de 30/11/2026",
+      "Nota do ponto de controle com a X-VIA de 04/12/2026",
+      "Agenda do Zimbra de 30/11 a 13/12 (python -m src.semana --agenda)",
+      "Mensagens do Fabio no chat de 07/12/2026 (homologação, evidências, pacotes, Conecta, buscador, SmartPass)"
+    ],
+    "sistema": "Skill semana v2 · Claude Code (claude-opus-5-5)",
+    "trilha": "relatorios/2026-12-04.json no setdig-tfs-backlog; nota do vault 40-reunioes/[SGD] 04-12-26 - Resumo semanal",
+    "revisao": "Fabio, 07/12/2026: revisou a prévia no chat, corrigiu homologação, evidências, pacotes e SmartPass, e deu o ok",
+    "output": "Esta página e a nota do vault, levadas ao alinhamento de 07/12/2026 com a Duda"
+  },
+  "congelado_em": "",
+  "correcoes": []
+}
